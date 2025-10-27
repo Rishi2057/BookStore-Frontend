@@ -4,7 +4,7 @@ import { IoMdEye } from "react-icons/io";
 import { MdCancel } from "react-icons/md";
 import { HiCamera } from "react-icons/hi";
 import { Link, useParams } from 'react-router-dom';
-import '../../user/pages/ViewBook.css'
+import '../../user/pages/Viewbook.css'
 import { getASpecificBookAPI, paymentAPI } from '../../service/allAPI';
 import { serverURL } from '../../service/serverURL';
 
